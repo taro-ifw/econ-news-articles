@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-11-29
+- 1. 海外口座の情報交換で国外所得の申告が急増　なお実額を大きく下回る　南アフリカ（https://taro-ifw.github.io/econ-news-articles/2026-11-29/1.html）　種類：論文／分野：開発／出典：CEPR Discussion Papers
+- 2. 戦争や金融危機では国家が貸し手に　1790年以降の公的融資120万件を分析（https://taro-ifw.github.io/econ-news-articles/2026-11-29/2.html）　種類：論文／分野：国際金融／出典：Kiel Working Papers
+- 3. 対ロシア貿易に関税、ウクライナ支援に年最大160億ユーロ　Kiel（https://taro-ifw.github.io/econ-news-articles/2026-11-29/3.html）　種類：記事／分野：地経学／出典：Kiel Policy Briefs
+- 4. 対ロシア関税でウクライナ支援を　凍結資産の利子収入を上回る財源に　Kiel（https://taro-ifw.github.io/econ-news-articles/2026-11-29/4.html）　種類：記事／分野：地経学／出典：Kiel Policy Briefs
+- 5. ホルムズ海峡封鎖の打撃、最貧国に集中　肥料経由で食料価格が上昇　Kiel（https://taro-ifw.github.io/econ-news-articles/2026-11-29/5.html）　種類：記事／分野：地経学／出典：Kiel Policy Briefs
+
 ## 2026-11-28
 - 1. アフリカの零細鉱山、衛星画像で50,000カ所超を特定　鉱物価格に素早く反応（https://taro-ifw.github.io/econ-news-articles/2026-11-28/1.html）　種類：論文／分野：開発／出典：CEPR Discussion Papers
 - 2. 開発金融の民間資金の動員、市場のゆがみが深刻なほど効果は小さく　Panizza氏（https://taro-ifw.github.io/econ-news-articles/2026-11-28/2.html）　種類：論文／分野：国際金融／出典：CEPR Discussion Papers
