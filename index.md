@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-11-30
+- 1. アフリカのインフラ整備、制度の質による差は小さめ　衛星画像と機械学習で地図化（https://taro-ifw.github.io/econ-news-articles/2026-11-30/1.html）　種類：論文／分野：開発／出典：AEA Papers and Proceedings
+- 2. 政府債務は統計で過少に報告　修正幅は平均でGDP比約1%　100年分の統計を検証（https://taro-ifw.github.io/econ-news-articles/2026-11-30/2.html）　種類：論文／分野：国際金融／出典：CEPR Discussion Papers
+- 3. IMF・世銀の低所得国の債務評価枠組み「時代遅れ」　Gill氏ら、2026年の見直しを批判（https://taro-ifw.github.io/econ-news-articles/2026-11-30/3.html）　種類：記事／分野：国際金融／出典：VoxEU
+- 4. 国家の通貨、寿命の中央値は33年　1850年以降の568通貨をデータベース化（https://taro-ifw.github.io/econ-news-articles/2026-11-30/4.html）　種類：記事／分野：国際金融／出典：VoxEU
+- 5. 欧州に市場参入と域内生産を結び付ける手段を　「中国ショック2.0」で　Kiel提言（https://taro-ifw.github.io/econ-news-articles/2026-11-30/5.html）　種類：記事／分野：地経学／出典：Kiel Policy Briefs
+
 ## 2026-11-29
 - 1. 海外口座の情報交換で国外所得の申告が急増　なお実額を大きく下回る　南アフリカ（https://taro-ifw.github.io/econ-news-articles/2026-11-29/1.html）　種類：論文／分野：開発／出典：CEPR Discussion Papers
 - 2. 戦争や金融危機では国家が貸し手に　1790年以降の公的融資120万件を分析（https://taro-ifw.github.io/econ-news-articles/2026-11-29/2.html）　種類：論文／分野：国際金融／出典：Kiel Working Papers
