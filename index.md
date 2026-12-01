@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-01
+- 1. 世界銀行の移民関連融資、70%超の国に10年間ゼロ　難民支援に集中　労働移民向けは年1100万ドル（https://taro-ifw.github.io/econ-news-articles/2026-12-01/1.html）　種類：論文／分野：開発／出典：World Development
+- 2. 開発銀行の低利融資、気候災害に強い資本の比率を10年で最大20%に　ブラジルで試算（https://taro-ifw.github.io/econ-news-articles/2026-12-01/2.html）　種類：論文／分野：国際金融／出典：CEPR Discussion Papers
+- 3. 途上国の金融発展、先進国との差は縮まらず　特に金融市場で格差　世界銀行の新データで分析（https://taro-ifw.github.io/econ-news-articles/2026-12-01/3.html）　種類：記事／分野：国際金融／出典：VoxEU
+- 4. 第三国市場で先進国が中国にシェアを奪われる　ドイツの低下、中国要因は3分の1程度　キール研究所（https://taro-ifw.github.io/econ-news-articles/2026-12-01/4.html）　種類：記事／分野：貿易／出典：Kiel Policy Briefs
+- 5. ロシア経済、財政余力ほぼ尽き成長停止　中国への依存深まる　キール研究所など報告書（https://taro-ifw.github.io/econ-news-articles/2026-12-01/5.html）　種類：記事／分野：地経学／出典：Kiel Reports
+
 ## 2026-11-30
 - 1. アフリカのインフラ整備、制度の質による差は小さめ　衛星画像と機械学習で地図化（https://taro-ifw.github.io/econ-news-articles/2026-11-30/1.html）　種類：論文／分野：開発／出典：AEA Papers and Proceedings
 - 2. 政府債務は統計で過少に報告　修正幅は平均でGDP比約1%　100年分の統計を検証（https://taro-ifw.github.io/econ-news-articles/2026-11-30/2.html）　種類：論文／分野：国際金融／出典：CEPR Discussion Papers
