@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-02
+- 1. 納税通知に所有者名と写真、納付率が2%から8%超に　罰則の明記が条件　リベリア（https://taro-ifw.github.io/econ-news-articles/2026-12-02/1.html）　種類：論文／分野：開発／出典：American Economic Review
+- 2. 脱炭素に要る金属の貿易、中国が中心に　供給減の物価押し上げは化石燃料の倍（https://taro-ifw.github.io/econ-news-articles/2026-12-02/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
+- 3. 大規模な資産の供与、最貧困層の女性を洪水と干ばつから守る　バングラデシュ農村（https://taro-ifw.github.io/econ-news-articles/2026-12-02/3.html）　種類：記事／分野：開発／出典：VoxDev
+- 4. シリアの電力復興、化石燃料と民営化を優先し料金上昇　IDOSが国際協力を提言（https://taro-ifw.github.io/econ-news-articles/2026-12-02/4.html）　種類：記事／分野：開発／出典：IDOS Discussion Papers
+- 5. 公共事業で造った資産、干ばつや洪水への備えに　マラウイの事業をIDOSが調査（https://taro-ifw.github.io/econ-news-articles/2026-12-02/5.html）　種類：記事／分野：開発／出典：IDOS Discussion Papers
+
 ## 2026-12-01
 - 1. 世界銀行の移民関連融資、70%超の国に10年間ゼロ　難民支援に集中　労働移民向けは年1100万ドル（https://taro-ifw.github.io/econ-news-articles/2026-12-01/1.html）　種類：論文／分野：開発／出典：World Development
 - 2. 開発銀行の低利融資、気候災害に強い資本の比率を10年で最大20%に　ブラジルで試算（https://taro-ifw.github.io/econ-news-articles/2026-12-01/2.html）　種類：論文／分野：国際金融／出典：CEPR Discussion Papers
