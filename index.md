@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-03
+- 1. 援助要員と武装勢力の協力、相手の種類と紛争への近さが左右　コンゴ民主共和国（https://taro-ifw.github.io/econ-news-articles/2026-12-03/1.html）　種類：論文／分野：開発／出典：World Development
+- 2. 大国の経済的威圧、企業と政府のどちらを狙うか　Clayton氏らがモデルで分析（https://taro-ifw.github.io/econ-news-articles/2026-12-03/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
+- 3. アフリカの国家の能力、西欧型制度の移植でなく地域に根ざした道を　VoxDev（https://taro-ifw.github.io/econ-news-articles/2026-12-03/3.html）　種類：記事／分野：開発／出典：VoxDev
+- 4. AI経済で新興国の利益は応用分野に　AI関連機器の輸出シェア0.8%　EBRD（https://taro-ifw.github.io/econ-news-articles/2026-12-03/4.html）　種類：記事／分野：地経学／出典：VoxEU
+- 5. 中国の経済政策、安全保障の論理が軸に　米中のジレンマ深める恐れ　Tan氏（https://taro-ifw.github.io/econ-news-articles/2026-12-03/5.html）　種類：記事／分野：地経学／出典：PIIE Working Papers
+
 ## 2026-12-02
 - 1. 納税通知に所有者名と写真、納付率が2%から8%超に　罰則の明記が条件　リベリア（https://taro-ifw.github.io/econ-news-articles/2026-12-02/1.html）　種類：論文／分野：開発／出典：American Economic Review
 - 2. 脱炭素に要る金属の貿易、中国が中心に　供給減の物価押し上げは化石燃料の倍（https://taro-ifw.github.io/econ-news-articles/2026-12-02/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
