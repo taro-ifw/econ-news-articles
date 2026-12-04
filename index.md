@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-04
+- 1. 電力と通信のインフラ、そろえば効果が拡大　サハラ以南アフリカの集落を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-04/1.html）　種類：論文／分野：開発／出典：Kiel Working Papers
+- 2. 人民元の国際化、中国との銀行のつながりが推進力　BISが2025年調査を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-04/2.html）　種類：論文／分野：地経学／出典：BIS Working Papers
+- 3. 開発データ事業、援助削減で資金難　AidData、融資の増加を懸念（https://taro-ifw.github.io/econ-news-articles/2026-12-04/3.html）　種類：記事／分野：開発／出典：AidData Blog
+- 4. 米国の中国切り離しに限界　PIIE、要所の特定と同盟国との協調を提言（https://taro-ifw.github.io/econ-news-articles/2026-12-04/4.html）　種類：記事／分野：地経学／出典：PIIE Policy Briefs
+- 5. 米国の重要鉱物備蓄、企業の参加義務化を　PIIEのHendrix氏が提言（https://taro-ifw.github.io/econ-news-articles/2026-12-04/5.html）　種類：記事／分野：地経学／出典：PIIE Policy Briefs
+
 ## 2026-12-03
 - 1. 援助要員と武装勢力の協力、相手の種類と紛争への近さが左右　コンゴ民主共和国（https://taro-ifw.github.io/econ-news-articles/2026-12-03/1.html）　種類：論文／分野：開発／出典：World Development
 - 2. 大国の経済的威圧、企業と政府のどちらを狙うか　Clayton氏らがモデルで分析（https://taro-ifw.github.io/econ-news-articles/2026-12-03/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
