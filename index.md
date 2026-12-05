@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-05
+- 1. 援助のランタン、ほぼすべて村内に　ケニアで移動を追跡、専門家の予想に反す（https://taro-ifw.github.io/econ-news-articles/2026-12-05/1.html）　種類：論文／分野：開発／出典：World Bank Economic Review
+- 2. 外国の関税引き上げ、途上国は自ら関税を下げれば損失の3倍超の利益　世界銀行（https://taro-ifw.github.io/econ-news-articles/2026-12-05/2.html）　種類：論文／分野：貿易／出典：World Bank Policy Research Working Papers
+- 3. アフリカのインフラ向け公的資金、開発銀行が45%　民間動員に課題　OECD（https://taro-ifw.github.io/econ-news-articles/2026-12-05/3.html）　種類：記事／分野：国際金融／出典：OECD Development Centre Working Papers
+- 4. 地政学目的のドル供給、行き過ぎればドルとFedの独立性を損なう　PIIE（https://taro-ifw.github.io/econ-news-articles/2026-12-05/4.html）　種類：記事／分野：地経学／出典：PIIE Policy Briefs
+- 5. 米国、国際秩序の擁護から異議へ　各国が取りうる戦略的な立場を整理　IDOS（https://taro-ifw.github.io/econ-news-articles/2026-12-05/5.html）　種類：記事／分野：開発／出典：IDOS Discussion Papers
+
 ## 2026-12-04
 - 1. 電力と通信のインフラ、そろえば効果が拡大　サハラ以南アフリカの集落を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-04/1.html）　種類：論文／分野：開発／出典：Kiel Working Papers
 - 2. 人民元の国際化、中国との銀行のつながりが推進力　BISが2025年調査を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-04/2.html）　種類：論文／分野：地経学／出典：BIS Working Papers
