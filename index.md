@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-06
+- 1. 難民キャンプに近い地域ほど経済成長　人道支援が経路、感染症も増加　バングラデシュ（https://taro-ifw.github.io/econ-news-articles/2026-12-06/1.html）　種類：論文／分野：開発／出典：World Development
+- 2. 気候投資への民間資金、新興・途上国で確保に課題　IMF論文が分析の枠組み（https://taro-ifw.github.io/econ-news-articles/2026-12-06/2.html）　種類：論文／分野：国際金融／出典：IMF Working Papers
+- 3. 輸入先の集中、貿易ショックへの反応を増幅　輸送費の上昇で輸入大幅減　OECD（https://taro-ifw.github.io/econ-news-articles/2026-12-06/3.html）　種類：記事／分野：貿易／出典：OECD Economics Department Working Papers
+- 4. アフリカ18カ国の投資効果分析、統計の不足が課題　一部の国は分析可能　OECD（https://taro-ifw.github.io/econ-news-articles/2026-12-06/4.html）　種類：記事／分野：開発／出典：OECD Development Centre Working Papers
+- 5. 日本の産業政策、経済安保で復活　Armstrong氏ら、補助金の国際規律を求める（https://taro-ifw.github.io/econ-news-articles/2026-12-06/5.html）　種類：記事／分野：地経学／出典：RIETI Discussion Papers
+
 ## 2026-12-05
 - 1. 援助のランタン、ほぼすべて村内に　ケニアで移動を追跡、専門家の予想に反す（https://taro-ifw.github.io/econ-news-articles/2026-12-05/1.html）　種類：論文／分野：開発／出典：World Bank Economic Review
 - 2. 外国の関税引き上げ、途上国は自ら関税を下げれば損失の3倍超の利益　世界銀行（https://taro-ifw.github.io/econ-news-articles/2026-12-05/2.html）　種類：論文／分野：貿易／出典：World Bank Policy Research Working Papers
