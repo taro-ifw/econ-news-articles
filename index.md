@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-07
+- 1. アフリカの技術革新の遅れ、援助の設計にも一因　Wantchekon氏、研究能力への長期投資を提言（https://taro-ifw.github.io/econ-news-articles/2026-12-07/1.html）　種類：論文／分野：開発／出典：Kiel Working Papers
+- 2. 中国の産業補助金、戦略分野の純輸出を押し上げ　他国の輸出は減少　IMF論文が世界の厚生低下を試算（https://taro-ifw.github.io/econ-news-articles/2026-12-07/2.html）　種類：論文／分野：地経学／出典：IMF Working Papers
+- 3. 東南アジアの中国製機械部品の輸入増、対米迂回輸出は確認されず　対米の完成品輸出と連動（https://taro-ifw.github.io/econ-news-articles/2026-12-07/3.html）　種類：記事／分野：貿易／出典：IDE-JETRO Discussion Papers
+- 4. 移民の送金、外国資本の急な流出時に途上国の生産減を和らげる　160カ国・地域を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-07/4.html）　種類：記事／分野：国際金融／出典：VoxEU
+- 5. 子どもへの環境授業、受けていない親の選択も変える　インドで1446組を対象に実験（https://taro-ifw.github.io/econ-news-articles/2026-12-07/5.html）　種類：記事／分野：開発／出典：VoxDev
+
 ## 2026-12-06
 - 1. 難民キャンプに近い地域ほど経済成長　人道支援が経路、感染症も増加　バングラデシュ（https://taro-ifw.github.io/econ-news-articles/2026-12-06/1.html）　種類：論文／分野：開発／出典：World Development
 - 2. 気候投資への民間資金、新興・途上国で確保に課題　IMF論文が分析の枠組み（https://taro-ifw.github.io/econ-news-articles/2026-12-06/2.html）　種類：論文／分野：国際金融／出典：IMF Working Papers
