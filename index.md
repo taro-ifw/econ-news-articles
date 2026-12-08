@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-08
+- 1. 税制改革に万能の道筋はない　世界銀行、国の実情に合わせた2段階の点検手法を提示（https://taro-ifw.github.io/econ-news-articles/2026-12-08/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
+- 2. 自然災害で途上国の国債利回りが上昇　短期債に上乗せ金利　IMF、途上国72カ国を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-08/2.html）　種類：論文／分野：国際金融／出典：IMF Working Papers
+- 3. ブラジルの債務問題、根は政策金利連動の国債　歳出削減だけでは安定せず　PIIE（https://taro-ifw.github.io/econ-news-articles/2026-12-08/3.html）　種類：記事／分野：国際金融／出典：PIIE RealTime Economics
+- 4. ギグ運転手の女性、インドとインドネシアで2%未満　最大の壁は登録の前に　VoxDev（https://taro-ifw.github.io/econ-news-articles/2026-12-08/4.html）　種類：記事／分野：開発／出典：VoxDev
+- 5. 米政府の企業株保有、運用はFRB型の独立機関で　供給網の強靭化を最優先に　PIIE（https://taro-ifw.github.io/econ-news-articles/2026-12-08/5.html）　種類：記事／分野：地経学／出典：PIIE RealTime Economics
+
 ## 2026-12-07
 - 1. アフリカの技術革新の遅れ、援助の設計にも一因　Wantchekon氏、研究能力への長期投資を提言（https://taro-ifw.github.io/econ-news-articles/2026-12-07/1.html）　種類：論文／分野：開発／出典：Kiel Working Papers
 - 2. 中国の産業補助金、戦略分野の純輸出を押し上げ　他国の輸出は減少　IMF論文が世界の厚生低下を試算（https://taro-ifw.github.io/econ-news-articles/2026-12-07/2.html）　種類：論文／分野：地経学／出典：IMF Working Papers
