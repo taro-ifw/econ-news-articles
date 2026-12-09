@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-09
+- 1. 英国の議員、報道が援助への世論を動かすと市民より強く認識　議員107人を調査（https://taro-ifw.github.io/econ-news-articles/2026-12-09/1.html）　種類：論文／分野：開発／出典：World Development
+- 2. 米国のレアアース精製の自給率引き上げ、財政負担は抑えられる　IMFの研究者らが試算（https://taro-ifw.github.io/econ-news-articles/2026-12-09/2.html）　種類：論文／分野：地経学／出典：IMF Working Papers
+- 3. バングラデシュの税収危機は政治の問題　支配層との取引に沿った改革を　VoxDev（https://taro-ifw.github.io/econ-news-articles/2026-12-09/3.html）　種類：記事／分野：開発／出典：VoxDev
+- 4. 北米の重要鉱物確保、鉱業の人手不足が壁　メキシコ人材の活用を提言　PIIE（https://taro-ifw.github.io/econ-news-articles/2026-12-09/4.html）　種類：記事／分野：地経学／出典：PIIE Policy Briefs
+- 5. ドルの優位は決済技術だけでは保てず　Bordo氏ら、民間通貨の歴史からGENIUS法を検証（https://taro-ifw.github.io/econ-news-articles/2026-12-09/5.html）　種類：記事／分野：地経学／出典：VoxEU
+
 ## 2026-12-08
 - 1. 税制改革に万能の道筋はない　世界銀行、国の実情に合わせた2段階の点検手法を提示（https://taro-ifw.github.io/econ-news-articles/2026-12-08/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
 - 2. 自然災害で途上国の国債利回りが上昇　短期債に上乗せ金利　IMF、途上国72カ国を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-08/2.html）　種類：論文／分野：国際金融／出典：IMF Working Papers
