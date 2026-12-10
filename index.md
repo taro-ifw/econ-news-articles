@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-10
+- 1. 途上国の現金給付、規模拡大で経済効果が縮小も　マラウイの実験データでモデル分析（https://taro-ifw.github.io/econ-news-articles/2026-12-10/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
+- 2. 輸出規制の標的企業、国内で代替技術を開発　対ロ制裁では中国・インド企業が参入（https://taro-ifw.github.io/econ-news-articles/2026-12-10/2.html）　種類：論文／分野：地経学／出典：BIS Working Papers
+- 3. 米国の関税や制裁で対米評価が悪化　途上国指導者の大半が回答　AidData（https://taro-ifw.github.io/econ-news-articles/2026-12-10/3.html）　種類：記事／分野：地経学／出典：AidData Blog
+- 4. 海外への出稼ぎで所得は3倍に　政府間協定で仲介費用を削減　Mobarak氏（https://taro-ifw.github.io/econ-news-articles/2026-12-10/4.html）　種類：記事／分野：開発／出典：VoxDev
+- 5. 中国のWTO加盟支持は唯一可能な選択　加盟25年で「誤り」論に反論　PIIE（https://taro-ifw.github.io/econ-news-articles/2026-12-10/5.html）　種類：記事／分野：貿易／出典：PIIE RealTime Economics
+
 ## 2026-12-09
 - 1. 英国の議員、報道が援助への世論を動かすと市民より強く認識　議員107人を調査（https://taro-ifw.github.io/econ-news-articles/2026-12-09/1.html）　種類：論文／分野：開発／出典：World Development
 - 2. 米国のレアアース精製の自給率引き上げ、財政負担は抑えられる　IMFの研究者らが試算（https://taro-ifw.github.io/econ-news-articles/2026-12-09/2.html）　種類：論文／分野：地経学／出典：IMF Working Papers
