@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-11
+- 1. 193カ国の税制措置、AIで3922件をデータ化　見込み税収は実際の税収の変化を予測（https://taro-ifw.github.io/econ-news-articles/2026-12-11/1.html）　種類：論文／分野：開発／出典：IMF Working Papers
+- 2. 通貨危機でステーブルコイン保有が約75%増加　188カ国の資金の流れを推計（https://taro-ifw.github.io/econ-news-articles/2026-12-11/2.html）　種類：論文／分野：国際金融／出典：IMF Working Papers
+- 3. 太陽光・風力・EVの生産、政府支援で中国に集中　供給網に脆弱性　OECD（https://taro-ifw.github.io/econ-news-articles/2026-12-11/3.html）　種類：記事／分野：貿易／出典：OECD Trade Policy Papers
+- 4. 自国の報道で地政学リスクが高い国ほど、新規の海外投資が増加　RIETI論文（https://taro-ifw.github.io/econ-news-articles/2026-12-11/4.html）　種類：記事／分野：地経学／出典：RIETI Discussion Papers
+- 5. 対立国への依存、安全保障と品質の歯止めがあれば有権者は容認　日本の4000人で実験（https://taro-ifw.github.io/econ-news-articles/2026-12-11/5.html）　種類：記事／分野：地経学／出典：RIETI Discussion Papers
+
 ## 2026-12-10
 - 1. 途上国の現金給付、規模拡大で経済効果が縮小も　マラウイの実験データでモデル分析（https://taro-ifw.github.io/econ-news-articles/2026-12-10/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
 - 2. 輸出規制の標的企業、国内で代替技術を開発　対ロ制裁では中国・インド企業が参入（https://taro-ifw.github.io/econ-news-articles/2026-12-10/2.html）　種類：論文／分野：地経学／出典：BIS Working Papers
