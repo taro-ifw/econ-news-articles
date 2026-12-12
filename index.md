@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-12
+- 1. 中等教育の奨学金、ガーナの若者の所得を11%押し上げ　15年追跡した実験（https://taro-ifw.github.io/econ-news-articles/2026-12-12/1.html）　種類：論文／分野：開発／出典：Quarterly Journal of Economics
+- 2. 貿易協調、もろさ増す　最も離脱しやすい国は中国に　84カ国を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-12/2.html）　種類：論文／分野：貿易／出典：CEPR Discussion Papers
+- 3. ウクライナの予算支援、EUが60%超を担う　厳しい改革条件で支払いに遅れ（https://taro-ifw.github.io/econ-news-articles/2026-12-12/3.html）　種類：記事／分野：開発／出典：Kiel Policy Briefs
+- 4. サハラ以南の都市化、十分な雇用生まず　世銀報告書が地域の類型別に政策を提言（https://taro-ifw.github.io/econ-news-articles/2026-12-12/4.html）　種類：記事／分野：開発／出典：VoxDev
+- 5. 資源価格1%上昇で歳入0.3%増、歳出は5年で追いつく　資源輸出国の財政（https://taro-ifw.github.io/econ-news-articles/2026-12-12/5.html）　種類：記事／分野：開発／出典：VoxEU
+
 ## 2026-12-11
 - 1. 193カ国の税制措置、AIで3922件をデータ化　見込み税収は実際の税収の変化を予測（https://taro-ifw.github.io/econ-news-articles/2026-12-11/1.html）　種類：論文／分野：開発／出典：IMF Working Papers
 - 2. 通貨危機でステーブルコイン保有が約75%増加　188カ国の資金の流れを推計（https://taro-ifw.github.io/econ-news-articles/2026-12-11/2.html）　種類：論文／分野：国際金融／出典：IMF Working Papers
