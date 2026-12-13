@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-13
+- 1. 台風後の住宅の強化、貧しい自治体ほど進まず　フィリピンの20年を分析　世界銀行（https://taro-ifw.github.io/econ-news-articles/2026-12-13/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
+- 2. 高所得国の保護主義、低所得国の国際供給網への参加を抑制　中所得国には及ばず（https://taro-ifw.github.io/econ-news-articles/2026-12-13/2.html）　種類：論文／分野：貿易／出典：Journal of International Economics
+- 3. 国際開発金融機関の民間資金動員、倍率の高さは成果の証明にならず　IDOS（https://taro-ifw.github.io/econ-news-articles/2026-12-13/3.html）　種類：記事／分野：国際金融／出典：IDOS Discussion Papers
+- 4. ドイツの経済協力、成長余地のある産業に集中を　IDOSが新たな指針を提案（https://taro-ifw.github.io/econ-news-articles/2026-12-13/4.html）　種類：記事／分野：開発／出典：IDOS Discussion Papers
+- 5. ガーナとナイジェリアの新しい開発銀行、政治介入を防ぐ体制を確立　資金量に課題（https://taro-ifw.github.io/econ-news-articles/2026-12-13/5.html）　種類：記事／分野：国際金融／出典：IDOS Discussion Papers
+
 ## 2026-12-12
 - 1. 中等教育の奨学金、ガーナの若者の所得を11%押し上げ　15年追跡した実験（https://taro-ifw.github.io/econ-news-articles/2026-12-12/1.html）　種類：論文／分野：開発／出典：Quarterly Journal of Economics
 - 2. 貿易協調、もろさ増す　最も離脱しやすい国は中国に　84カ国を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-12/2.html）　種類：論文／分野：貿易／出典：CEPR Discussion Papers
