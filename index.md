@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-14
+- 1. 税務行政の質が高い国ほど中小・若い企業と大企業の生産性格差が小さく　IMF研究（https://taro-ifw.github.io/econ-news-articles/2026-12-14/1.html）　種類：論文／分野：開発／出典：IMF Working Papers
+- 2. 制裁下のロシア向け輸出、トルコ企業は拡大し欧米系子会社は抑制　代金はリラ建てに（https://taro-ifw.github.io/econ-news-articles/2026-12-14/2.html）　種類：論文／分野：地経学／出典：Journal of International Economics
+- 3. EUの輸出規制、対象品目の輸出を一時10〜20%減少　企業は政治的に近い国へ（https://taro-ifw.github.io/econ-news-articles/2026-12-14/3.html）　種類：記事／分野：貿易／出典：VoxEU
+- 4. 欧州が依存する輸入品、中国は輸入の30%を担うが技術の支配は3%　米国は46%（https://taro-ifw.github.io/econ-news-articles/2026-12-14/4.html）　種類：記事／分野：地経学／出典：VoxEU
+- 5. 産業政策、環境より安全保障へ　補助金から関税と規制に軸足　Kiel研究所（https://taro-ifw.github.io/econ-news-articles/2026-12-14/5.html）　種類：記事／分野：貿易／出典：Kiel Reports
+
 ## 2026-12-13
 - 1. 台風後の住宅の強化、貧しい自治体ほど進まず　フィリピンの20年を分析　世界銀行（https://taro-ifw.github.io/econ-news-articles/2026-12-13/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
 - 2. 高所得国の保護主義、低所得国の国際供給網への参加を抑制　中所得国には及ばず（https://taro-ifw.github.io/econ-news-articles/2026-12-13/2.html）　種類：論文／分野：貿易／出典：Journal of International Economics
