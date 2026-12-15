@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-15
+- 1. 気温1度上昇で農業の就業比率6ポイント増　アフリカ12カ国、女性や若者で強く（https://taro-ifw.github.io/econ-news-articles/2026-12-15/1.html）　種類：論文／分野：開発／出典：Journal of Development Economics
+- 2. 米国の援助停止、中国は全体では穴埋めせず　影響力を競う国には選択的に配分（https://taro-ifw.github.io/econ-news-articles/2026-12-15/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
+- 3. グリーン水素事業の安全策、実施は分断された制度が課題　モロッコとオマーン（https://taro-ifw.github.io/econ-news-articles/2026-12-15/3.html）　種類：記事／分野：開発／出典：IDOS Discussion Papers
+- 4. 投資協定の重点、投資家保護から投資の円滑化へ　4037協定のうち102が明記（https://taro-ifw.github.io/econ-news-articles/2026-12-15/4.html）　種類：記事／分野：貿易／出典：IDOS Discussion Papers
+- 5. ルワンダの環境配慮型建築、政策は整うも市場に根付かず　IDOSが854社を調査（https://taro-ifw.github.io/econ-news-articles/2026-12-15/5.html）　種類：記事／分野：開発／出典：IDOS Discussion Papers
+
 ## 2026-12-14
 - 1. 税務行政の質が高い国ほど中小・若い企業と大企業の生産性格差が小さく　IMF研究（https://taro-ifw.github.io/econ-news-articles/2026-12-14/1.html）　種類：論文／分野：開発／出典：IMF Working Papers
 - 2. 制裁下のロシア向け輸出、トルコ企業は拡大し欧米系子会社は抑制　代金はリラ建てに（https://taro-ifw.github.io/econ-news-articles/2026-12-14/2.html）　種類：論文／分野：地経学／出典：Journal of International Economics
