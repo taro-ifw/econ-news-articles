@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-16
+- 1. 紛争下のイエメン、農業食料分野の雇用創出は市場インフラが制約　世界銀行の分析（https://taro-ifw.github.io/econ-news-articles/2026-12-16/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
+- 2. 中国のレアアース支配、過剰生産で参入を阻止　米国の補助金は参入の手前が最適（https://taro-ifw.github.io/econ-news-articles/2026-12-16/2.html）　種類：論文／分野：地経学／出典：NBER Working Papers
+- 3. 欧州の衛星通信、独自網はStarlinkの30倍のコスト　キール研究所が共同整備を提言（https://taro-ifw.github.io/econ-news-articles/2026-12-16/3.html）　種類：記事／分野：地経学／出典：Kiel Policy Briefs
+- 4. Starlinkの代替、独とEUが別々に整備し費用は約30倍　キール研究所が統合を提言（https://taro-ifw.github.io/econ-news-articles/2026-12-16/4.html）　種類：記事／分野：地経学／出典：Kiel Policy Briefs
+- 5. 国有企業、排出が多く補助金も手厚い　炭素価格の負担は軽く　OECDが企業データで分析（https://taro-ifw.github.io/econ-news-articles/2026-12-16/5.html）　種類：記事／分野：貿易／出典：OECD Trade Policy Papers
+
 ## 2026-12-15
 - 1. 気温1度上昇で農業の就業比率6ポイント増　アフリカ12カ国、女性や若者で強く（https://taro-ifw.github.io/econ-news-articles/2026-12-15/1.html）　種類：論文／分野：開発／出典：Journal of Development Economics
 - 2. 米国の援助停止、中国は全体では穴埋めせず　影響力を競う国には選択的に配分（https://taro-ifw.github.io/econ-news-articles/2026-12-15/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
