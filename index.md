@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-17
+- 1. 貧困世帯への一括給付、額を三倍にしても上乗せ効果わずか　ウガンダの実験（https://taro-ifw.github.io/econ-news-articles/2026-12-17/1.html）　種類：論文／分野：開発／出典：NBER Working Papers
+- 2. 資金の制約がアフリカ企業の輸出を阻む　サハラ以南11カ国3980社（https://taro-ifw.github.io/econ-news-articles/2026-12-17/2.html）　種類：論文／分野：貿易／出典：Journal of African Business
+- 3. ロシアの影響力を数値化、東欧・ユーラシア17カ国のデータ公開　AidData（https://taro-ifw.github.io/econ-news-articles/2026-12-17/3.html）　種類：記事／分野：地経学／出典：AidData Blog
+- 4. 罰則なしの義務教育延長でも就学増　先住民や農村の子で効果大　メキシコ（https://taro-ifw.github.io/econ-news-articles/2026-12-17/4.html）　種類：記事／分野：開発／出典：VoxDev
+- 5. 一般の農家による新品種の比較栽培、有力農家と同等に情報広げる　バングラデシュ（https://taro-ifw.github.io/econ-news-articles/2026-12-17/5.html）　種類：記事／分野：開発／出典：VoxDev
+
 ## 2026-12-16
 - 1. 紛争下のイエメン、農業食料分野の雇用創出は市場インフラが制約　世界銀行の分析（https://taro-ifw.github.io/econ-news-articles/2026-12-16/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
 - 2. 中国のレアアース支配、過剰生産で参入を阻止　米国の補助金は参入の手前が最適（https://taro-ifw.github.io/econ-news-articles/2026-12-16/2.html）　種類：論文／分野：地経学／出典：NBER Working Papers
