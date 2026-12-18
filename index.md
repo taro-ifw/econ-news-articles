@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-18
+- 1. 強い台風の頻発、フィリピン経済の生産を減らし物価を押し上げ　IMFが分析（https://taro-ifw.github.io/econ-news-articles/2026-12-18/1.html）　種類：論文／分野：開発／出典：IMF Working Papers
+- 2. EUの国境炭素調整、輸出国の負担は計算方法で逆転も　世界銀行が176カ国を推計（https://taro-ifw.github.io/econ-news-articles/2026-12-18/2.html）　種類：論文／分野：貿易／出典：World Bank Policy Research Working Papers
+- 3. 中国の台頭、途上国の成長に差し引きで恩恵　中国の減速と黒字拡大で縮小へ（https://taro-ifw.github.io/econ-news-articles/2026-12-18/3.html）　種類：記事／分野：開発／出典：VoxEU
+- 4. 経済力は市場の為替レートで比較を　Frankel氏ら、米国は中国より大きいと主張（https://taro-ifw.github.io/econ-news-articles/2026-12-18/4.html）　種類：記事／分野：地経学／出典：VoxEU
+- 5. 東日本大震災の被災中小企業、売上高の差は2024年まで縮まらず　RIETI（https://taro-ifw.github.io/econ-news-articles/2026-12-18/5.html）　種類：記事／分野：開発／出典：RIETI Discussion Papers
+
 ## 2026-12-17
 - 1. 貧困世帯への一括給付、額を三倍にしても上乗せ効果わずか　ウガンダの実験（https://taro-ifw.github.io/econ-news-articles/2026-12-17/1.html）　種類：論文／分野：開発／出典：NBER Working Papers
 - 2. 資金の制約がアフリカ企業の輸出を阻む　サハラ以南11カ国3980社（https://taro-ifw.github.io/econ-news-articles/2026-12-17/2.html）　種類：論文／分野：貿易／出典：Journal of African Business
