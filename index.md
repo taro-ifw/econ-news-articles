@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-19
+- 1. 貧困対策の補助金、増額しても効果は伸びず　ウガンダで支給額を変えた実験（https://taro-ifw.github.io/econ-news-articles/2026-12-19/1.html）　種類：論文／分野：開発／出典：CEPR Discussion Papers
+- 2. 金利上昇で債権者が大幅な減免に応じやすく　政府の債務不履行を促すとモデルで示す（https://taro-ifw.github.io/econ-news-articles/2026-12-19/2.html）　種類：論文／分野：国際金融／出典：American Economic Review
+- 3. 投資協定の安全保障例外、乱用防止の条項を軽視すべきでない　RIETIのNisugi氏（https://taro-ifw.github.io/econ-news-articles/2026-12-19/3.html）　種類：記事／分野：地経学／出典：RIETI Discussion Papers
+- 4. 母系社会出身の女性、HIV感染リスク43%高く　Loper氏、定期的な検査の普及を提言（https://taro-ifw.github.io/econ-news-articles/2026-12-19/4.html）　種類：記事／分野：開発／出典：VoxDev
+- 5. 技能の豊富な国、技能集約型産業での比較優位を失う　貿易費用の低下と自動化が要因（https://taro-ifw.github.io/econ-news-articles/2026-12-19/5.html）　種類：記事／分野：貿易／出典：RIETI Discussion Papers
+
 ## 2026-12-18
 - 1. 強い台風の頻発、フィリピン経済の生産を減らし物価を押し上げ　IMFが分析（https://taro-ifw.github.io/econ-news-articles/2026-12-18/1.html）　種類：論文／分野：開発／出典：IMF Working Papers
 - 2. EUの国境炭素調整、輸出国の負担は計算方法で逆転も　世界銀行が176カ国を推計（https://taro-ifw.github.io/econ-news-articles/2026-12-18/2.html）　種類：論文／分野：貿易／出典：World Bank Policy Research Working Papers
