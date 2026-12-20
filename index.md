@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-20
+- 1. 住宅部門、世界のGDPの15%を占める　農業や製造業に匹敵　85カ国を推計（https://taro-ifw.github.io/econ-news-articles/2026-12-20/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
+- 2. 中国の地方政府と提携するベトナムの省、米中貿易戦争後に企業の貿易が拡大　因果関係には慎重（https://taro-ifw.github.io/econ-news-articles/2026-12-20/2.html）　種類：論文／分野：貿易／出典：Regional Studies
+- 3. 欧州、米国債の優遇をやめれば米国に年最大420億ドルの負担　キール研究所が金融面の対抗手段を試算（https://taro-ifw.github.io/econ-news-articles/2026-12-20/3.html）　種類：記事／分野：地経学／出典：Kiel Reports
+- 4. 有志国の品目別協定、WTOでの自由化の道筋に　情報技術協定の第2段階でIT製品の貿易が拡大　キール研究所（https://taro-ifw.github.io/econ-news-articles/2026-12-20/4.html）　種類：記事／分野：貿易／出典：Kiel Policy Briefs
+- 5. 米国債の優遇をやめれば利回りが11〜14bp上昇　キール研究所、欧州の金融面の対抗手段を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-20/5.html）　種類：記事／分野：地経学／出典：Kiel Reports
+
 ## 2026-12-19
 - 1. 貧困対策の補助金、増額しても効果は伸びず　ウガンダで支給額を変えた実験（https://taro-ifw.github.io/econ-news-articles/2026-12-19/1.html）　種類：論文／分野：開発／出典：CEPR Discussion Papers
 - 2. 金利上昇で債権者が大幅な減免に応じやすく　政府の債務不履行を促すとモデルで示す（https://taro-ifw.github.io/econ-news-articles/2026-12-19/2.html）　種類：論文／分野：国際金融／出典：American Economic Review
