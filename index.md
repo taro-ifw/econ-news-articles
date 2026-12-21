@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-21
+- 1. 金利の上限規制で企業向け融資が36%増加　バングラデシュの信用登録データで検証（https://taro-ifw.github.io/econ-news-articles/2026-12-21/1.html）　種類：論文／分野：開発／出典：NBER Working Papers
+- 2. 電源プラグの規格の違いが電子機器の輸出を妨げる　中国の輸出企業調査でも裏付け（https://taro-ifw.github.io/econ-news-articles/2026-12-21/2.html）　種類：論文／分野：貿易／出典：Journal of International Economics
+- 3. 米国の関税、返金の見込みで輸入の減少がほぼ半減　法的根拠が効果を左右（https://taro-ifw.github.io/econ-news-articles/2026-12-21/3.html）　種類：記事／分野：貿易／出典：VoxEU
+- 4. 家族で初の大学進学者への学費免除、技術系の卒業と就職を後押し　インド（https://taro-ifw.github.io/econ-news-articles/2026-12-21/4.html）　種類：記事／分野：開発／出典：VoxDev
+- 5. 国有企業の補助金、貿易協定の規律に空白も　補助金の大きい国は未締結　OECD（https://taro-ifw.github.io/econ-news-articles/2026-12-21/5.html）　種類：記事／分野：貿易／出典：OECD Trade Policy Papers
+
 ## 2026-12-20
 - 1. 住宅部門、世界のGDPの15%を占める　農業や製造業に匹敵　85カ国を推計（https://taro-ifw.github.io/econ-news-articles/2026-12-20/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
 - 2. 中国の地方政府と提携するベトナムの省、米中貿易戦争後に企業の貿易が拡大　因果関係には慎重（https://taro-ifw.github.io/econ-news-articles/2026-12-20/2.html）　種類：論文／分野：貿易／出典：Regional Studies
