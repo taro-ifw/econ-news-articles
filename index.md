@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-22
+- 1. 乳幼児期の現金給付と栄養指導、8年後の子の行動を改善　バングラデシュの実験（https://taro-ifw.github.io/econ-news-articles/2026-12-22/1.html）　種類：論文／分野：開発／出典：World Bank Economic Review
+- 2. 冷戦期の援助、供与国の輸出を押し上げるも費用に見合わず　ソ連・中国の新データで分析（https://taro-ifw.github.io/econ-news-articles/2026-12-22/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
+- 3. エネルギー支援策の財政負担1040億ドル　半分超が一律の価格抑制　OECD（https://taro-ifw.github.io/econ-news-articles/2026-12-22/3.html）　種類：記事／分野：開発／出典：OECD ECOSCOPE
+- 4. ミャンマー、2021年のクーデター後に中国への輸入依存強まる　Aung Set氏が分析（https://taro-ifw.github.io/econ-news-articles/2026-12-22/4.html）　種類：記事／分野：開発／出典：IDE-JETRO Discussion Papers
+- 5. 障害者の生計支援、農業への移行促すも偏見は減らず　ウガンダの約3400世帯の実験（https://taro-ifw.github.io/econ-news-articles/2026-12-22/5.html）　種類：記事／分野：開発／出典：VoxDev
+
 ## 2026-12-21
 - 1. 金利の上限規制で企業向け融資が36%増加　バングラデシュの信用登録データで検証（https://taro-ifw.github.io/econ-news-articles/2026-12-21/1.html）　種類：論文／分野：開発／出典：NBER Working Papers
 - 2. 電源プラグの規格の違いが電子機器の輸出を妨げる　中国の輸出企業調査でも裏付け（https://taro-ifw.github.io/econ-news-articles/2026-12-21/2.html）　種類：論文／分野：貿易／出典：Journal of International Economics
