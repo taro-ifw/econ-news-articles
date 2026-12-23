@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-23
+- 1. 読み書き教育の指導役、外部の指導員から校長に移しても効果は同等　ハイチで実験（https://taro-ifw.github.io/econ-news-articles/2026-12-23/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
+- 2. 中国を供給国として失えば実質所得3%減　1995〜97年の約10倍　137カ国（https://taro-ifw.github.io/econ-news-articles/2026-12-23/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
+- 3. 対外資産でみた世界の不均衡、1980年から四倍近くに　米国がほぼ半分（https://taro-ifw.github.io/econ-news-articles/2026-12-23/3.html）　種類：記事／分野：国際金融／出典：VoxEU
+- 4. 電子商取引の条項を含む貿易協定、貿易の増加は平均より約22%小さく　CEPII（https://taro-ifw.github.io/econ-news-articles/2026-12-23/4.html）　種類：記事／分野：貿易／出典：CEPII Working Papers
+- 5. 鉱物資源の価格変動、主因は需要側で供給の逼迫ではない　CEPIIが世紀超を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-23/5.html）　種類：記事／分野：地経学／出典：CEPII Working Papers
+
 ## 2026-12-22
 - 1. 乳幼児期の現金給付と栄養指導、8年後の子の行動を改善　バングラデシュの実験（https://taro-ifw.github.io/econ-news-articles/2026-12-22/1.html）　種類：論文／分野：開発／出典：World Bank Economic Review
 - 2. 冷戦期の援助、供与国の輸出を押し上げるも費用に見合わず　ソ連・中国の新データで分析（https://taro-ifw.github.io/econ-news-articles/2026-12-22/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
