@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-24
+- 1. 小口融資、中国で所得を押し上げ貧困を削減　政府主導の大規模事業を実験で検証（https://taro-ifw.github.io/econ-news-articles/2026-12-24/1.html）　種類：論文／分野：開発／出典：Journal of the European Economic Association
+- 2. 重要鉱物の供給は価格に反応、紛争地に近い鉱山では鈍く　世界の鉱山単位データで推計（https://taro-ifw.github.io/econ-news-articles/2026-12-24/2.html）　種類：論文／分野：地経学／出典：World Bank Economic Review
+- 3. 中小企業のデジタル化、道具の数より業務への定着が重要　東南アジアの企業調査（https://taro-ifw.github.io/econ-news-articles/2026-12-24/3.html）　種類：記事／分野：貿易／出典：RIETI Discussion Papers
+- 4. 高付加価値化で輸出と実質賃金に長期の伸び　OECDがコスタリカの電子産業を試算（https://taro-ifw.github.io/econ-news-articles/2026-12-24/4.html）　種類：記事／分野：貿易／出典：OECD Economics Department Working Papers
+- 5. 半日の進路指導でカンボジアの高校進学率が上昇　効果は3年以上持続（https://taro-ifw.github.io/econ-news-articles/2026-12-24/5.html）　種類：記事／分野：開発／出典：VoxDev
+
 ## 2026-12-23
 - 1. 読み書き教育の指導役、外部の指導員から校長に移しても効果は同等　ハイチで実験（https://taro-ifw.github.io/econ-news-articles/2026-12-23/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
 - 2. 中国を供給国として失えば実質所得3%減　1995〜97年の約10倍　137カ国（https://taro-ifw.github.io/econ-news-articles/2026-12-23/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
