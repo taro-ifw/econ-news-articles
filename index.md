@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-25
+- 1. 女性戦闘員の戦略的価値、男女の役割規範が厳しい社会ほど大きく　トルコのクルド武装闘争を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-25/1.html）　種類：論文／分野：開発／出典：Journal of Conflict Resolution
+- 2. 重要鉱物の貿易の分断、化石燃料の制限より世界経済の損失大きく　エネルギー転換で脆弱性増す恐れ（https://taro-ifw.github.io/econ-news-articles/2026-12-25/2.html）　種類：論文／分野：地経学／出典：IMF Working Papers
+- 3. 中国の援助事業の近くに住むアフリカ市民、開発の自国負担に消極的　世界銀行の事業では差なし　26カ国を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-25/3.html）　種類：記事／分野：開発／出典：RIETI Discussion Papers
+- 4. 中立国オーストリア、ウクライナ侵攻で物資備蓄の経済防衛策が再び脚光　RIETIが経済安保の歴史を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-25/4.html）　種類：記事／分野：地経学／出典：RIETI Discussion Papers
+- 5. 開発経済学の主要な進展を一冊に　Pande氏ら編集の開発経済学ハンドブック第6巻、草稿をVoxDevが集約（https://taro-ifw.github.io/econ-news-articles/2026-12-25/5.html）　種類：記事／分野：開発／出典：VoxDev
+
 ## 2026-12-24
 - 1. 小口融資、中国で所得を押し上げ貧困を削減　政府主導の大規模事業を実験で検証（https://taro-ifw.github.io/econ-news-articles/2026-12-24/1.html）　種類：論文／分野：開発／出典：Journal of the European Economic Association
 - 2. 重要鉱物の供給は価格に反応、紛争地に近い鉱山では鈍く　世界の鉱山単位データで推計（https://taro-ifw.github.io/econ-news-articles/2026-12-24/2.html）　種類：論文／分野：地経学／出典：World Bank Economic Review
