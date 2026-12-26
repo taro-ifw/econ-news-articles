@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-26
+- 1. 都市の貧困世帯への給付、対象選びの費用は給付額の6.7%　トーゴの首都圏で検証（https://taro-ifw.github.io/econ-news-articles/2026-12-26/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
+- 2. 国境閉鎖でルワンダ企業はタンザニアからの調達に転換　元の品目の回復は10件に1件（https://taro-ifw.github.io/econ-news-articles/2026-12-26/2.html）　種類：論文／分野：貿易／出典：IMF Working Papers
+- 3. 第二次トランプ政権の追加関税、輸出国が値下げで負担　31カ国の輸出を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-26/3.html）　種類：記事／分野：貿易／出典：IDE-JETRO Discussion Papers
+- 4. アフリカの都市の高い賃金、製造業の拡大を抑える可能性　Fukunishi氏が指摘（https://taro-ifw.github.io/econ-news-articles/2026-12-26/4.html）　種類：記事／分野：開発／出典：IDE-JETRO Discussion Papers
+- 5. フランスの債務危機は回避可能、問題は政治の分断　PIIE、ユーロ圏の支援策を検証（https://taro-ifw.github.io/econ-news-articles/2026-12-26/5.html）　種類：記事／分野：国際金融／出典：PIIE RealTime Economics
+
 ## 2026-12-25
 - 1. 女性戦闘員の戦略的価値、男女の役割規範が厳しい社会ほど大きく　トルコのクルド武装闘争を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-25/1.html）　種類：論文／分野：開発／出典：Journal of Conflict Resolution
 - 2. 重要鉱物の貿易の分断、化石燃料の制限より世界経済の損失大きく　エネルギー転換で脆弱性増す恐れ（https://taro-ifw.github.io/econ-news-articles/2026-12-25/2.html）　種類：論文／分野：地経学／出典：IMF Working Papers
