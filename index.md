@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-27
+- 1. 難民の自立には就労の権利が有効　現金給付の効果は一時的　世銀のRozo氏（https://taro-ifw.github.io/econ-news-articles/2026-12-27/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
+- 2. 外貨準備のドル離れ、2010年代は見かけほど進まず　小規模国はユーロからドルへ（https://taro-ifw.github.io/econ-news-articles/2026-12-27/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
+- 3. 米関税下でも輸入増、AI投資の拡大と関連設備の除外が要因　Ferrante氏ら（https://taro-ifw.github.io/econ-news-articles/2026-12-27/3.html）　種類：記事／分野：貿易／出典：VoxEU
+- 4. 「過剰生産能力」を理由にした米関税は口実　PIIE、関税の権限は議会にと主張（https://taro-ifw.github.io/econ-news-articles/2026-12-27/4.html）　種類：記事／分野：貿易／出典：PIIE RealTime Economics
+- 5. ユーロ建てのトークン化短期証券で資本市場の統合を　Verwey氏が提言（https://taro-ifw.github.io/econ-news-articles/2026-12-27/5.html）　種類：記事／分野：地経学／出典：VoxEU
+
 ## 2026-12-26
 - 1. 都市の貧困世帯への給付、対象選びの費用は給付額の6.7%　トーゴの首都圏で検証（https://taro-ifw.github.io/econ-news-articles/2026-12-26/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
 - 2. 国境閉鎖でルワンダ企業はタンザニアからの調達に転換　元の品目の回復は10件に1件（https://taro-ifw.github.io/econ-news-articles/2026-12-26/2.html）　種類：論文／分野：貿易／出典：IMF Working Papers
