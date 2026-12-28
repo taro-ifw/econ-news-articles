@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-28
+- 1. インドの女性向けシェア住宅、家賃が男性向けより6〜8%高く　性別規範が背景（https://taro-ifw.github.io/econ-news-articles/2026-12-28/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
+- 2. 特定国への輸入依存が高い品目ほど関税を高く　2018年の米対中関税を説明する理論（https://taro-ifw.github.io/econ-news-articles/2026-12-28/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
+- 3. 米国の撤退から3年、アフガニスタン支援は開発援助へ　AidDataの研究者が提言（https://taro-ifw.github.io/econ-news-articles/2026-12-28/3.html）　種類：記事／分野：開発／出典：AidData Blog
+- 4. 韓国の国内移住者、親の所得に左右されにくく　移住の機会は親の資産次第　OECD（https://taro-ifw.github.io/econ-news-articles/2026-12-28/4.html）　種類：記事／分野：開発／出典：OECD Economics Department Working Papers
+- 5. AIブームがなければ米貿易赤字はGDP比1¾%　Furman氏が試算（https://taro-ifw.github.io/econ-news-articles/2026-12-28/5.html）　種類：記事／分野：貿易／出典：PIIE RealTime Economics
+
 ## 2026-12-27
 - 1. 難民の自立には就労の権利が有効　現金給付の効果は一時的　世銀のRozo氏（https://taro-ifw.github.io/econ-news-articles/2026-12-27/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
 - 2. 外貨準備のドル離れ、2010年代は見かけほど進まず　小規模国はユーロからドルへ（https://taro-ifw.github.io/econ-news-articles/2026-12-27/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
