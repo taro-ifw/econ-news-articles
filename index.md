@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-29
+- 1. 大型の現金給付、農村世帯の生産効率を高める　ケニアの実験で市場のゆがみを緩和（https://taro-ifw.github.io/econ-news-articles/2026-12-29/1.html）　種類：論文／分野：開発／出典：CEPR Discussion Papers
+- 2. 国債の再編を容易にする政策、逆効果の恐れ　再編しない約束は他の債券にも利点（https://taro-ifw.github.io/econ-news-articles/2026-12-29/2.html）　種類：論文／分野：国際金融／出典：CEPR Discussion Papers
+- 3. 中国の地方政府、公共データを資産化して資金調達　PIIE「新たなバブルの恐れ」（https://taro-ifw.github.io/econ-news-articles/2026-12-29/3.html）　種類：記事／分野：開発／出典：PIIE RealTime Economics
+- 4. 炭素税の税率、実証的な推計より他国の水準を参照　IDOSが13の国・地域を比較（https://taro-ifw.github.io/econ-news-articles/2026-12-29/4.html）　種類：記事／分野：開発／出典：IDOS Discussion Papers
+- 5. 途上国は世界の脱炭素への貢献を問え　Hausmann氏、再エネ適地への産業移転を説く（https://taro-ifw.github.io/econ-news-articles/2026-12-29/5.html）　種類：記事／分野：開発／出典：VoxDev
+
 ## 2026-12-28
 - 1. インドの女性向けシェア住宅、家賃が男性向けより6〜8%高く　性別規範が背景（https://taro-ifw.github.io/econ-news-articles/2026-12-28/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
 - 2. 特定国への輸入依存が高い品目ほど関税を高く　2018年の米対中関税を説明する理論（https://taro-ifw.github.io/econ-news-articles/2026-12-28/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
