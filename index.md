@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-30
+- 1. 格差縮小を開発の中心目標に　Clementi氏ら、アフリカの構造転換と格差を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-30/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
+- 2. 技術の管理を国外に握られた製品、輸入が増加　欧州28カ国の特許と貿易を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-30/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
+- 3. EUの関税優遇撤回、カンボジアの靴の輸出が約50%減　他市場への振り替えは起きず（https://taro-ifw.github.io/econ-news-articles/2026-12-30/3.html）　種類：記事／分野：貿易／出典：IDE-JETRO Discussion Papers
+- 4. FTAの関税削減、恩恵は高所得層に偏る　カンボジアの家計を分析　中所得層は損失（https://taro-ifw.github.io/econ-news-articles/2026-12-30/4.html）　種類：記事／分野：貿易／出典：IDE-JETRO Discussion Papers
+- 5. 輸出拡大による教育の階層上昇は限定的　ベトナム、教育水準の最も低い親の子のみ（https://taro-ifw.github.io/econ-news-articles/2026-12-30/5.html）　種類：記事／分野：開発／出典：IDE-JETRO Discussion Papers
+
 ## 2026-12-29
 - 1. 大型の現金給付、農村世帯の生産効率を高める　ケニアの実験で市場のゆがみを緩和（https://taro-ifw.github.io/econ-news-articles/2026-12-29/1.html）　種類：論文／分野：開発／出典：CEPR Discussion Papers
 - 2. 国債の再編を容易にする政策、逆効果の恐れ　再編しない約束は他の債券にも利点（https://taro-ifw.github.io/econ-news-articles/2026-12-29/2.html）　種類：論文／分野：国際金融／出典：CEPR Discussion Papers
