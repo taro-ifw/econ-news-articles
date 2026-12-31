@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2026-12-31
+- 1. 気象・水文予報の改善、カンボジアのGDPを最大4.30%押し上げ　世界銀行が試算（https://taro-ifw.github.io/econ-news-articles/2026-12-31/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
+- 2. 輸入依存の偏りが国家間の力の源に　関係悪化を見込む国は貿易を調整　Liu氏ら（https://taro-ifw.github.io/econ-news-articles/2026-12-31/2.html）　種類：論文／分野：地経学／出典：Quarterly Journal of Economics
+- 3. 欧州はアフリカに背を向けている　元IMFのAbe氏、人口問題の共同解決を主張（https://taro-ifw.github.io/econ-news-articles/2026-12-31/3.html）　種類：記事／分野：地経学／出典：VoxEU
+- 4. タイの地場企業、日系よりコストを価格に転嫁　差は人件費で最大　170社調査（https://taro-ifw.github.io/econ-news-articles/2026-12-31/4.html）　種類：記事／分野：その他／出典：IDE-JETRO Discussion Papers
+- 5. 米中貿易や関税の合法性、イラン戦争　PIIEが2026年に最も読まれた記事を公表（https://taro-ifw.github.io/econ-news-articles/2026-12-31/5.html）　種類：記事／分野：貿易／出典：PIIE RealTime Economics
+
 ## 2026-12-30
 - 1. 格差縮小を開発の中心目標に　Clementi氏ら、アフリカの構造転換と格差を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-30/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
 - 2. 技術の管理を国外に握られた製品、輸入が増加　欧州28カ国の特許と貿易を分析（https://taro-ifw.github.io/econ-news-articles/2026-12-30/2.html）　種類：論文／分野：地経学／出典：CEPR Discussion Papers
