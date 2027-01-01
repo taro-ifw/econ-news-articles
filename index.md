@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2027-01-01
+- 1. 住民主導の開発事業、インフラは整うも結束や紛争に効果なし　コンゴ東部400地域の実験（https://taro-ifw.github.io/econ-news-articles/2027-01-01/1.html）　種類：論文／分野：開発／出典：Journal of Development Economics
+- 2. 公的債務の統計、平均でGDP比約1%の過少報告　隠れ債務は危機の際に発覚（https://taro-ifw.github.io/econ-news-articles/2027-01-01/2.html）　種類：論文／分野：国際金融／出典：Kiel Working Papers
+- 3. 紛争後のインフレ予想の平均値、上振れの偏りの恐れ　予測者の担当国の偏在が原因（https://taro-ifw.github.io/econ-news-articles/2027-01-01/3.html）　種類：記事／分野：国際金融／出典：VoxEU
+- 4. 技術革新にAIを挙げた企業は0.6%　国のAIへの備えだけでは不十分　158カ国の企業調査（https://taro-ifw.github.io/econ-news-articles/2027-01-01/4.html）　種類：記事／分野：開発／出典：VoxEU
+- 5. ロボット教材で児童の問題を分解して解く力が向上　女子は理数系に前向きに　パラグアイ（https://taro-ifw.github.io/econ-news-articles/2027-01-01/5.html）　種類：記事／分野：開発／出典：VoxDev
+
 ## 2026-12-31
 - 1. 気象・水文予報の改善、カンボジアのGDPを最大4.30%押し上げ　世界銀行が試算（https://taro-ifw.github.io/econ-news-articles/2026-12-31/1.html）　種類：論文／分野：開発／出典：World Bank Policy Research Working Papers
 - 2. 輸入依存の偏りが国家間の力の源に　関係悪化を見込む国は貿易を調整　Liu氏ら（https://taro-ifw.github.io/econ-news-articles/2026-12-31/2.html）　種類：論文／分野：地経学／出典：Quarterly Journal of Economics
