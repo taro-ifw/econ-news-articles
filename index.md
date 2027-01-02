@@ -2,6 +2,13 @@
 
 日付ごとの全文は YYYY-MM-DD/articles.md にある。
 
+## 2027-01-02
+- 1. 援助側の事業管理、統治の弱い国で成果を下支え　受入国の統治は代替できず　世界銀行（https://taro-ifw.github.io/econ-news-articles/2027-01-02/1.html）　種類：論文／分野：開発／出典：World Development
+- 2. 国債を一括で再編する投票ルール、最適な方式は保有者の違い次第　Galli氏ら（https://taro-ifw.github.io/econ-news-articles/2027-01-02/2.html）　種類：論文／分野：国際金融／出典：Journal of Financial Economics
+- 3. 中南米経済、耐性保つも成長は力不足　OECD、財政再建とAIでの生産性向上を提言（https://taro-ifw.github.io/econ-news-articles/2027-01-02/3.html）　種類：記事／分野：開発／出典：OECD ECOSCOPE
+- 4. 気候リスクの民間と国家の分担、公的介入の設計が課題　VoxEUで研究課題を提示（https://taro-ifw.github.io/econ-news-articles/2027-01-02/4.html）　種類：記事／分野：その他／出典：VoxEU
+- 5. 被災中小企業の回復、先を見越した戦略変更が財務を改善　日本の3,500社調査（https://taro-ifw.github.io/econ-news-articles/2027-01-02/5.html）　種類：記事／分野：開発／出典：RIETI Discussion Papers
+
 ## 2027-01-01
 - 1. 住民主導の開発事業、インフラは整うも結束や紛争に効果なし　コンゴ東部400地域の実験（https://taro-ifw.github.io/econ-news-articles/2027-01-01/1.html）　種類：論文／分野：開発／出典：Journal of Development Economics
 - 2. 公的債務の統計、平均でGDP比約1%の過少報告　隠れ債務は危機の際に発覚（https://taro-ifw.github.io/econ-news-articles/2027-01-01/2.html）　種類：論文／分野：国際金融／出典：Kiel Working Papers
